@@ -1,32 +1,31 @@
-# Hey, I'm Ale 👋
 
-📍 **Colombia** | 🔍 **OSINT & AI Tool Builder** | 🔐 **Cybersecurity Learner** | 🏠 **Home Automation**
+# Ale (kahz12)
 
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org) [![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev) [![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](#) [![Home Assistant](https://img.shields.io/badge/-Home_Assistant-41BDF5?style=flat-square&logo=homeassistant&logoColor=white)](https://www.home-assistant.io) [![Termux](https://img.shields.io/badge/-Termux-000000?style=flat-square&logo=android&logoColor=white)](https://termux.dev) [![Gemini](https://img.shields.io/badge/-Gemini_AI-8E75B2?style=flat-square&logo=google&logoColor=white)](https://aistudio.google.com)
+**Python & Go Developer** | **Local-First AI & MCP** | **OSINT & Network Security** | **Bogota, Colombia**
 
-> Self-taught developer. C5 spinal cord injury — I run everything remotely from my phone via TeamViewer & KDE Connect.
-> Building tools at the intersection of AI, security, and accessibility.
+[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org) [![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev) [![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](#) [![Termux](https://img.shields.io/badge/-Termux-000000?style=flat-square&logo=android&logoColor=white)](https://termux.dev) [![Gemini](https://img.shields.io/badge/-Gemini_AI-8E75B2?style=flat-square&logo=google&logoColor=white)](https://aistudio.google.com)
 
----
-
-## Projects
-
-| | Repo | Description |
-|--|------|-------------|
-| 🔌 | **[DroidMCP](https://github.com/kahz12/DroidMCP)** | Native MCP servers for Android/Termux — ARM64 Go binaries, zero dependencies. Filesystem, GitHub, scraper, network, clipboard & shell tools for any MCP client. |
-| 🔍 | **[ScannUs](https://github.com/kahz12/ScannUs)** | OSINT & web intelligence framework. Multi-engine search, AI dork generation, entity graphs, Selenium deep scraping, and evidence export. |
-| 📓 | **[Grimoire-MD](https://github.com/kahz12/Grimore-MD)** | Automated knowledge engine for Markdown vaults. Local LLM tagging, semantic search, RAG with hybrid BM25 + cosine retrieval. Runs 100% offline. |
-| 📡 | **[DroidNet Sentinel](https://github.com/kahz12/DroidNet-Sentinel)** | Network security toolkit for Android via Termux. WiFi scanning, device fingerprinting, ARP spoofing-based blocking, and deauth modules. |
-| ⚙️ | **[Automation-Tools](https://github.com/kahz12/Automation-Tools)** | 26 Python utilities behind a single CLI. File organizer, price monitor, AI summarizer, metadata extractor, duplicate finder, and more. |
+> Building local-first AI, network security, and mobile-native tooling.
+> Living with a C5 spinal cord injury, I engineer and operate my entire stack remotely from Android via Termux, TeamViewer, and KDE Connect — designing resilient software built for constrained environments and real autonomy.
 
 ---
 
-## What I'm Into
+## Flagship Projects
 
-- **OSINT & Intelligence** — Automating what used to take hours
-- **Network Security** — Scanning, intercepting, and hardening from a phone
-- **AI Workflows** — Local-first, privacy-respecting, actually useful
-- **Home Automation** — Turning my environment into something I actually control
+| Repo | Stack | Description |
+|------|-------|-------------|
+| **[Grimoire-MD](https://github.com/kahz12/Grimoire-MD)** | Python | Local-first cognitive engine for Markdown vaults. Offline LLM tagging, semantic indexing, and hybrid RAG (BM25 + cosine retrieval). |
+| **[DroidMCP](https://github.com/kahz12/DroidMCP)** | Go | Native MCP servers for Android/Termux. Zero-dependency ARM64 binaries exposing filesystem, GitHub, scraper, network, clipboard, and shell tools to any MCP client. |
+| **[DroidNet-Sentinel](https://github.com/kahz12/DroidNet-Sentinel)** | Python | Network monitoring and auditing toolkit for Android/Termux. WiFi reconnaissance, device fingerprinting, authorized security testing, and real-time Telegram alerts. |
+| **[ScannUs](https://github.com/kahz12/ScannUs)** | Python | AI-driven OSINT and web intelligence framework. Multi-engine search, automated dork generation, entity graphs, and structured evidence export. |
+
+---
+
+## Focus Areas
+
+- **Local-First AI & MCP** — Offline RAG pipelines, vector search, and native ARM64 tooling that keeps data under user control.
+- **OSINT & Network Security** — Automated reconnaissance, device fingerprinting, and network hardening running directly from mobile hardware.
+- **Autonomous & Accessible Systems** — Practical engineering and home automation workflows designed to maximize real-world independence.
 
 ---
 
@@ -34,13 +33,13 @@
 
 > *"Control the system before the system controls you."*
 
-I build tools to solve my own problems.
-Started out of necessity. Stayed for the craft.
+I build tools to eliminate my own bottlenecks. Started out of necessity; stayed for the craft.
 
 ---
 
 ## Reach Out
 
-Found something useful? Have a question or want to collaborate?
+Open to technical collaborations, security tooling discussions, and backend or AI engineering opportunities.
 
-Open an issue in any repo or find me here on GitHub.
+- **Email:** [ale12dev@gmail.com](mailto:ale12dev@gmail.com)
+- **GitHub:** Open an issue or discussion in any repository.
