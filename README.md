@@ -1,5 +1,5 @@
 
-# Ale (kahz12)
+# Hey, I'm Ale 👋
 
 **Python & Go Developer** | **Local-First AI & MCP** | **OSINT & Network Security** | **Bogota, Colombia**
 
@@ -14,7 +14,7 @@
 
 | Repo | Stack | Description |
 |------|-------|-------------|
-| **[Grimoire-MD](https://github.com/kahz12/Grimoire-MD)** | Python | Local-first cognitive engine for Markdown vaults. Offline LLM tagging, semantic indexing, and hybrid RAG (BM25 + cosine retrieval). |
+| **[Grimore-MD](https://github.com/kahz12/Grimore-MD)** | Python | Local-first cognitive engine for Markdown vaults. Offline LLM tagging, semantic indexing, and hybrid RAG (BM25 + cosine retrieval). |
 | **[DroidMCP](https://github.com/kahz12/DroidMCP)** | Go | Native MCP servers for Android/Termux. Zero-dependency ARM64 binaries exposing filesystem, GitHub, scraper, network, clipboard, and shell tools to any MCP client. |
 | **[DroidNet-Sentinel](https://github.com/kahz12/DroidNet-Sentinel)** | Python | Network monitoring and auditing toolkit for Android/Termux. WiFi reconnaissance, device fingerprinting, authorized security testing, and real-time Telegram alerts. |
 | **[ScannUs](https://github.com/kahz12/ScannUs)** | Python | AI-driven OSINT and web intelligence framework. Multi-engine search, automated dork generation, entity graphs, and structured evidence export. |
